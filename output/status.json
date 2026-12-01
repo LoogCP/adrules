@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-11-30T06:18:41.024024+08:00",
+  "run_at": "2026-12-01T14:13:49.210576+08:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "status": 200,
-      "entry_count": 81686
+      "entry_count": 80619
     },
     {
       "url": "https://adaway.org/hosts.txt",
@@ -19,12 +19,12 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "status": 200,
-      "entry_count": 50570
+      "entry_count": 50920
     },
     {
       "url": "https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad.txt",
       "status": 200,
-      "entry_count": 8597
+      "entry_count": 8669
     },
     {
       "url": "https://v.firebog.net/hosts/Easylist.txt",
@@ -49,7 +49,7 @@
     {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt",
       "status": 200,
-      "entry_count": 261470
+      "entry_count": 243887
     },
     {
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt",
@@ -59,12 +59,12 @@
     {
       "url": "https://big.oisd.nl/",
       "status": 200,
-      "entry_count": 219562
+      "entry_count": 212814
     }
   ],
-  "before_merge": 835160,
-  "blacklist": 508728,
+  "before_merge": 810184,
+  "blacklist": 505610,
   "whitelist": 264,
-  "total": 508992,
-  "dedup_rate": 0.3905
+  "total": 505874,
+  "dedup_rate": 0.3756
 }
