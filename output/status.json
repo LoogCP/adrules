@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-28T04:14:31.834852+08:00",
+  "run_at": "2026-12-29T08:19:38.486884+08:00",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "status": 200,
-      "entry_count": 86051
+      "entry_count": 85526
     },
     {
       "url": "https://adaway.org/hosts.txt",
@@ -14,27 +14,27 @@
     {
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt",
       "status": 200,
-      "entry_count": 992
+      "entry_count": 1010
     },
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "status": 200,
-      "entry_count": 51675
+      "entry_count": 51434
     },
     {
       "url": "https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad.txt",
       "status": 200,
-      "entry_count": 8863
+      "entry_count": 8560
     },
     {
       "url": "https://v.firebog.net/hosts/Easylist.txt",
       "status": 200,
-      "entry_count": 51181
+      "entry_count": 52305
     },
     {
       "url": "https://v.firebog.net/hosts/Easyprivacy.txt",
       "status": 200,
-      "entry_count": 43735
+      "entry_count": 43780
     },
     {
       "url": "https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt",
@@ -49,7 +49,7 @@
     {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt",
       "status": 200,
-      "entry_count": 276472
+      "entry_count": 282831
     },
     {
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt",
@@ -59,12 +59,12 @@
     {
       "url": "https://big.oisd.nl/",
       "status": 200,
-      "entry_count": 218786
+      "entry_count": 219476
     }
   ],
-  "before_merge": 860069,
-  "blacklist": 508740,
+  "before_merge": 867236,
+  "blacklist": 514221,
   "whitelist": 264,
-  "total": 509004,
-  "dedup_rate": 0.4082
+  "total": 514485,
+  "dedup_rate": 0.4068
 }
